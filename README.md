@@ -47,6 +47,7 @@ sherlock 'username' --timeout 2
 python whatsmyname.py -u 'username'
 ```
 - 🌐 [whatsmynameapp.net](https://whatsmynameapp.net/) _~ username enumeration_
+- 🌐 [UserSearch](https://usersearch.com/) _~ limited free username checks without an account; full platform access needs an account and premium data is paid_
 
 ## Email ✉️
 
