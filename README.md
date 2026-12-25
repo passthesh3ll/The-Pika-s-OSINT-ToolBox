@@ -187,6 +187,7 @@ telepathy -t '<NICKNAME>' -c
 - 🌐 [psnprofiles.com](https://psnprofiles.com/) _~ PSN profile parser_
 - 🌐 [xboxgamertag.com](https://xboxgamertag.com/) _~ XBL profile parser_
 - 🌐 [epic-lookup.com](https://epic-lookup.com/) _~ Epic profile parser_
+- 🌐 [nosubapp.com](https://nosubapp.com/) _~ free Twitch & Kick VOD viewer with synced chat, VOD availability checker & HLS M3U8 inspector_
 
 ## Location 🗺️
 
